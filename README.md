@@ -74,3 +74,4 @@ npm run preview
 - Admin autentifikatsiyasini xavfsiz login tizimi (JWT/sessiya) bilan almashtirish.
 - SMS yoki Telegram bot orqali bildirishnoma yuborishni qo'shish.
 - Onlayn to'lov (Payme, Click, Uzcard) integratsiyasi.
+# tandir
